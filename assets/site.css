@@ -467,3 +467,7 @@ img { max-width: 100%; height: auto; }
 /* Bearing only: search lives in a <li> inside ul.nav-menu; nav collapses at 768px. */
 .nav-menu li.search{list-style:none}
 @media (max-width:768px){.nav-menu li.search{padding:10px 20px}.nav-menu li.search .search-results{left:20px;right:20px;width:auto}}
+/* News index: category text links replacing the 4 big image cards (2026-12-08). */
+.catnav-links{display:flex;flex-wrap:wrap;gap:6px 26px;margin:2px 0 22px}
+.catnav-links a{color:#0e4d7a;font-weight:600;text-decoration:none}
+.catnav-links a:hover{text-decoration:underline}
