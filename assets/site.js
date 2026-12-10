@@ -96,5 +96,6 @@
       return;
       var btn = form.querySelector('button[type=submit]');
       if (btn){ btn.disabled = true; btn.dataset.label = btn.textContent; btn.textContent = '...'; }
+    });
   })(forms[f]);
 })();

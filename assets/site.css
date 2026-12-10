@@ -471,3 +471,7 @@ img { max-width: 100%; height: auto; }
 .catnav-links{display:flex;flex-wrap:wrap;gap:6px 26px;margin:2px 0 22px}
 .catnav-links a{color:#0e4d7a;font-weight:600;text-decoration:none}
 .catnav-links a:hover{text-decoration:underline}
+
+/* 悬浮按钮避让（2026-12-10）：内容区右侧留出安全距离，悬浮按钮不再压住正文/卡片按钮 */
+@media (max-width:1400px){.wrap{padding-right:88px}}
+@media (max-width:640px){.wrap{padding-right:76px}}
