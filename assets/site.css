@@ -475,3 +475,6 @@ img { max-width: 100%; height: auto; }
 /* 悬浮按钮避让（2026-12-10）：内容区右侧留出安全距离，悬浮按钮不再压住正文/卡片按钮 */
 @media (max-width:1400px){.wrap{padding-right:88px}}
 @media (max-width:640px){.wrap{padding-right:76px}}
+
+/* layout fix 20261213 */
+html,body{overflow-x:hidden}
