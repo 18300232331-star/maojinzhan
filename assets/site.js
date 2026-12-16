@@ -412,3 +412,34 @@ function build(){
 }
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",build);else build();
 })();
+
+/* Catalogue download strip 20261216 */
+(function(){
+var host=location.hostname.replace(/^www\./,"");
+var CAT={
+"jishto.cn":"/assets/catalogues/safety-shoes-catalogue-2026.pdf",
+"qizhonggj.cn":"/assets/catalogues/towel-catalogue-2026.pdf",
+"cmgloves.cn":"/assets/catalogues/work-gloves-catalogue-2026.pdf"};
+var url=CAT[host]; if(!url)return;
+var lang=(document.documentElement.lang||"en").slice(0,2);
+var T={en:["Download our 2026 catalogue (PDF)","All models, specs and packing in one file."],
+zh:["下载2026产品画册（PDF）","全部型号、规格、包装一本看完。"],
+ko:["2026 카탈로그 다운로드 (PDF)","전 모델, 사양, 포장을 한 파일에."],
+ja:["2026カタログをダウンロード（PDF）","全モデル・仕様・包装を1ファイルに。"]};
+var t=T[lang]||T.en;
+function build(){
+ if(document.getElementById("catalogue-strip"))return;
+ var d=document.createElement("div"); d.id="catalogue-strip";
+ d.style.cssText="background:linear-gradient(135deg,#123a66,#0f2a4a);color:#fff;text-align:center;padding:26px 16px";
+ var a=document.createElement("a"); a.href=url; a.setAttribute("download","");
+ a.textContent="⬇ "+t[0];
+ a.style.cssText="display:inline-block;background:linear-gradient(135deg,#ffd166,#f4a261);color:#0f2a4a;font-weight:800;border-radius:999px;padding:13px 28px;text-decoration:none;font-size:15px";
+ var p=document.createElement("div"); p.textContent=t[1];
+ p.style.cssText="margin-top:10px;font-size:13px;opacity:.85";
+ d.appendChild(a); d.appendChild(p);
+ var footer=document.querySelector("footer");
+ if(footer&&footer.parentNode)footer.parentNode.insertBefore(d,footer);
+ else document.body.appendChild(d);
+}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",build);else build();
+})();
