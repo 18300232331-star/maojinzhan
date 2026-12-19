@@ -76,3 +76,13 @@ html,body{overflow-x:clip}
 
 /* 20261122 audit fix #12: clamp card text with ellipsis instead of hard cut */
 .card p,.catnav-card p,.news-card p{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+/* hotel-white-lightblue theme 20261218 */
+.lang-btn{border-color:#dce8f2;color:#16324a}
+.lang-menu{border-color:#dce8f2;border-radius:14px;box-shadow:0 14px 34px rgba(20,103,158,.16)}
+.lang-menu a:hover{background:#e6f1f9}
+.lang-menu a.on{background:#14679e}
+.card-filler{border:2px dashed #7fb8dd;background:#f2f7fb}
+.cm-quote-check{border-color:#dce8f2;background:#f7fbfe;border-radius:14px}
+.cm-quote-check h2{color:#14679e}
+.cm-keystrip th,.cm-keystrip td,.cm-decision th,.cm-decision td{border-color:#dce8f2}
+.cm-keystrip th,.cm-decision th{background:#eaf3fa}
