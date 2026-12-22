@@ -89,3 +89,8 @@ html,body{overflow-x:clip}
 
 /* hotel-linen mobile table fix 2026-12-22 */
 @media(max-width:640px){.cm-decision{min-width:620px;font-size:.88em}.cm-decision th,.cm-decision td{padding:7px 8px;white-space:normal;word-break:normal}}
+
+/* mobile-unify 20261222 (fitness baseline) */
+@media(max-width:640px){
+ .cm-decision,.cm-keystrip{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
+}

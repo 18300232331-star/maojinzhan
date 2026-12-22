@@ -551,3 +551,22 @@ footer.site{background:#0a2c46}
 form.lead{border-radius:16px}
 .float-rail .to-top{background:var(--brand)}
 @media (max-width:640px){.float-rail{background:#0b3a5c}}
+
+/* mobile-unify 20261222 (fitness baseline) */
+html,body{overflow-x:hidden;overflow-x:clip;max-width:100%}
+img,video,iframe{max-width:100%}
+pre{overflow-x:auto;max-width:100%}
+p,li,td,th{overflow-wrap:break-word}
+.table-wrap,.spec-scroll,.cmp{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
+
+.card{background:#fff}
+.card img,.related .card img{width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;background:#fff}
+.pd-main,.pd-detail figure img{object-fit:contain;background:#fff}
+@media(max-width:640px){
+ .wrap{padding-left:5%;padding-right:5%}
+ .grid3,.grid4,.related .grid4{gap:12px;grid-template-columns:repeat(2,1fr)}
+ .filter-bar{margin-left:-5.6%;margin-right:-5.6%;padding-left:5.6%;padding-right:5.6%}
+ table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
+ body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
+ #faq-assistant{bottom:calc(76px + env(safe-area-inset-bottom))!important}
+}
