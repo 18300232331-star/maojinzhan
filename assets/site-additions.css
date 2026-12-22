@@ -86,3 +86,6 @@ html,body{overflow-x:clip}
 .cm-quote-check h2{color:#14679e}
 .cm-keystrip th,.cm-keystrip td,.cm-decision th,.cm-decision td{border-color:#dce8f2}
 .cm-keystrip th,.cm-decision th{background:#eaf3fa}
+
+/* hotel-linen mobile table fix 2026-12-22 */
+@media(max-width:640px){.cm-decision{min-width:620px;font-size:.88em}.cm-decision th,.cm-decision td{padding:7px 8px;white-space:normal;word-break:normal}}
