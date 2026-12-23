@@ -21,3 +21,6 @@
 /ja/products/hotel-square-towel-2 /ja/products/hotel-square-towel 301
 /ja/products/hotel-square-towel-2.html /ja/products/hotel-square-towel 301
 /home/ / 301
+/en / 301
+/en/ / 301
+/en/* /:splat 301
