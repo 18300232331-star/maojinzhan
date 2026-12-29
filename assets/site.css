@@ -816,3 +816,43 @@ padding:5px 12px;letter-spacing:.04em}
 .catnav-card .more{margin-top:auto}
 @media(max-width:900px){#page-products .grid2{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:640px){#page-products .grid2{grid-template-columns:repeat(2,1fr);gap:12px}}
+
+/* ===== v6 hero one-space ad style 20261229 ===== */
+.hero-quad{display:none!important}
+.hero-suite{position:absolute;top:0;inset-inline-end:0;width:63%;height:100%;
+overflow:hidden;background-size:cover;background-position:center}
+.hero-suite img{width:100%;height:100%;object-fit:cover;object-position:center;
+display:block}
+.hero-suite::before{content:"";position:absolute;inset:0;z-index:1;
+background:linear-gradient(to right,#f7f2e9 0,rgba(247,242,233,0) 14%)}
+[dir=rtl] .hero-suite::before{
+background:linear-gradient(to left,#f7f2e9 0,rgba(247,242,233,0) 14%)}
+.hero-static .car-cap .wrap{width:min(540px,36%);max-width:none;box-sizing:border-box;
+padding-inline-end:28px;margin-inline-start:max(24px,4vw);margin-inline-end:auto}
+.hero-static .car-cap h1{font-size:clamp(30px,3.4vw,46px);line-height:1.14;
+letter-spacing:-.01em}
+.hero-static .hero-specs{gap:8px}
+@media(max-width:900px){.hero-suite{width:54%}
+.hero-static .car-cap .wrap{width:44%}}
+@media(max-width:640px){.car-track{height:760px}
+.hero-suite{width:100%;height:42%;top:auto;bottom:0}
+.hero-suite::before{background:linear-gradient(to bottom,#f7f2e9 0,rgba(247,242,233,0) 18%)}
+[dir=rtl] .hero-suite::before{background:linear-gradient(to bottom,#f7f2e9 0,rgba(247,242,233,0) 18%)}
+.hero-static .car-cap{align-items:flex-start}
+.hero-static .car-cap .wrap{width:100%;margin:0;padding:34px 22px 0}}
+
+/* ===== v6b hero image smaller 20261229 boss 18:24 ===== */
+.hero-static .car-track{height:500px}
+.hero-suite{width:48%;top:28px;bottom:28px;height:auto;inset-inline-end:4%;
+border-radius:20px;box-shadow:0 18px 44px rgba(31,58,54,.14)}
+.hero-static .car-cap .wrap{width:min(560px,42%);margin-inline-start:5vw;
+padding-inline-end:36px}
+.hero-static .car-cap h1{font-size:clamp(28px,3vw,42px)}
+@media(max-width:900px){.hero-static .car-track{height:470px}
+.hero-suite{width:45%;inset-inline-end:3%}
+.hero-static .car-cap .wrap{width:48%;margin-inline-start:4vw}}
+@media(max-width:640px){.hero-static .car-track{height:620px}
+.hero-suite{width:auto;left:18px;right:18px;height:33%;bottom:18px;top:auto;
+border-radius:16px}
+.hero-static .car-cap .wrap{width:100%;margin:0;padding:28px 22px 0}
+.hero-static .car-cap h1{font-size:30px}}
