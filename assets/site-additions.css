@@ -94,3 +94,15 @@ html,body{overflow-x:clip}
 @media(max-width:640px){
  .cm-decision,.cm-keystrip{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
 }
+
+/* ===== v3 style 20261229 additions (lang dropdown / checklists, flat sand-teal) ===== */
+.lang-btn{border-color:#c9bfa5;color:#22302e;background:#fff}
+.lang-menu{border-color:#e3dac8;border-radius:0;box-shadow:none;background:#fffdf8}
+.lang-menu a{border-radius:0;color:#22302e}
+.lang-menu a:hover{background:#f7f2e9}
+.lang-menu a.on{background:#0f4c4c;color:#fff}
+.card-filler{border:2px dashed #c9bfa5;background:#f7f2e9}
+.cm-quote-check{border-color:#e3dac8;background:#fffdf8;border-radius:0}
+.cm-quote-check h2{color:#0f4c4c}
+.cm-keystrip th,.cm-keystrip td,.cm-decision th,.cm-decision td{border-color:#e3dac8}
+.cm-keystrip th,.cm-decision th{background:#f1eadd}
