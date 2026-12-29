@@ -704,3 +704,80 @@ footer.site a{color:#cfe0dc}
  .float-rail{background:#173a3a;box-shadow:none}
  .float-rail a,.float-rail button{border-radius:10px}
 }
+
+/* ===== v4 audit fix 20261229 (bright towel hero 42/58, banner light, cards cover, gaps) ===== */
+/* header: search box fits, no truncation */
+.wrap{padding-right:40px}
+@media(max-width:1400px){.wrap{padding-right:40px}}
+nav.main{gap:16px;align-items:center}
+.search input{width:215px;font-size:13px}
+@media(max-width:1180px){.nav-tel{display:none}}
+/* hero: text 42% with content, bright towel image 58%, no black block */
+.carousel{background:#f7f2e9}
+.car-track{height:560px}
+.car-slide>img{width:58%;object-position:50% 50%}
+.car-cap .wrap{padding-inline-end:60%}
+.car-cap h1,.car-cap h2{font-size:44px;max-width:11em}
+.hero-specs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px;padding:0;list-style:none}
+.hero-specs li{background:#fffdf8;border:1px solid #e3dac8;color:#173a3a;
+padding:7px 14px;font-size:13.5px;font-weight:700}
+.car-cap .btn{margin-bottom:0}
+@media(max-width:1024px){.car-cap h1,.car-cap h2{font-size:36px}}
+@media(max-width:900px){.car-track{height:500px}.car-slide>img{width:52%}
+.car-cap .wrap{padding-inline-end:54%}}
+@media(max-width:640px){.car-track{height:640px}
+.car-slide>img{width:100%;height:44%}
+.car-cap .wrap{padding-inline-end:20px;padding-top:36px}
+.hero-specs{margin-bottom:20px}}
+/* inner banner: light text side, image side, no dark veil over whole width */
+.banner{background:#f1eadd;height:320px}
+.banner>img{inset-inline-start:auto;inset-inline-end:0;width:58%;object-position:50% 45%}
+.banner::after{display:none}
+.banner h1{color:#173a3a}
+.banner p{color:#5b665f;max-width:24em}
+.banner .wrap{padding-inline-end:60%}
+@media(max-width:900px){.banner>img{width:52%}.banner .wrap{padding-inline-end:54%}}
+@media(max-width:640px){.banner{height:420px}
+.banner>img{width:100%;height:46%;top:auto;bottom:0}
+.banner .wrap{padding-inline-end:20px;justify-content:flex-start;padding-top:36px}}
+/* cards: image fills card (no white letterbox), equal heights, aligned links */
+.card img,.related .card img{aspect-ratio:4/3;object-fit:cover;background:#f1eadd}
+.catnav-card img{aspect-ratio:16/9;object-fit:cover}
+.news-card img{aspect-ratio:16/9;height:auto;object-fit:cover;border-radius:0}
+.gallery img{border-radius:0}
+.card .body .more{margin-top:auto}
+.card-filler .body{justify-content:center;text-align:center}
+.card-filler .body .more{margin-top:14px}
+/* product detail: half image half spec, image fills */
+.pd-main{aspect-ratio:4/3;object-fit:cover;background:#f1eadd}
+.pd-detail figure img{aspect-ratio:16/10;object-fit:cover;background:#f1eadd}
+/* CTA ghost button visible on dark */
+.cta .btn.ghost{color:#fff;border-color:#fff}
+.cta .btn.ghost:hover{background:#fff;color:#173a3a}
+/* hero points equal height */
+.hero-points li{display:flex;align-items:center}
+
+/* ===== v4b 20261229 ===== */
+@media(max-width:640px){.car-track{height:730px}.car-slide>img{height:37%}}
+.news-card{padding:0;overflow:hidden;display:flex;flex-direction:column}
+.news-card>a{display:flex;flex-direction:column;flex:1}
+.news-card .body{padding:16px 20px 20px;display:flex;flex-direction:column;gap:6px;flex:1}
+.news-card img{width:100%}
+
+/* ===== v4c 20261229 filler centre ===== */
+.card-filler .body p{flex:none}
+.card-filler .body .more{margin-top:14px}
+
+/* ===== v4d 20261229 image swaps via CSS (binary webp cannot push; target
+   images already live on site, verified 200) ===== */
+.banner:has(>img[src*="hero-home"]){background-color:#f1eadd;
+background-image:url(/img/bath-towel-reactive-dyed-480gsm.webp);
+background-repeat:no-repeat;background-position:right center;background-size:58% 100%}
+.banner:has(>img[src*="hero-home"])>img{opacity:0}
+@media(max-width:900px){.banner:has(>img[src*="hero-home"]){background-size:52% 100%}}
+@media(max-width:640px){.banner:has(>img[src*="hero-home"]){
+background-size:100% 46%;background-position:center bottom}}
+img[src*="cat/face-towels"]{content:url(/img/face-towel-classic-cotton.webp)}
+img[src*="cat/bath-towels"]{content:url(/img/custom-jacquard-logo-bath-towel.webp)}
+img[src*="cat/hotel-towels"]{content:url(/img/bath-towel-satin-border-500gsm.webp)}
+img[src*="bath-towel-ring-spun-500gsm"]{content:url(/img/bath-towel-zero-twist-520gsm.webp)}

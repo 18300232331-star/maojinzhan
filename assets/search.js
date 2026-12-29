@@ -29,6 +29,7 @@
 (function () {
   var si = document.querySelector('.search input');
   if (!si) return;
+  si.placeholder = si.placeholder.split(/[,\uFF0C]/)[0]; /* v4: no truncation */
   var box = si.closest('.search');
   var res = box.querySelector('.search-results');
   if (!box || !res) return;
