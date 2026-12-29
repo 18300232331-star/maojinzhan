@@ -1,3 +1,9 @@
+/* inquiry-api switch 20261229: Formspree blocked, rewrite to self-hosted */
+(function(){var API="https://www.cmwuzi.com/api/inquiry";
+function rw(){document.querySelectorAll('form[action*="formspree.io"]').forEach(function(f){f.action=API;});}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",rw);else rw();
+var of=window.fetch;window.fetch=function(u,o){if(typeof u==="string"&&u.indexOf("formspree.io")!==-1)u=API;return of.call(this,u,o);};
+})();
 (function(){
   'use strict';
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
