@@ -482,3 +482,19 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
     });
   }catch(e){}
 })();
+
+/* v5 boss fix 20261229: brand notranslate (Chrome auto-translate turned
+   QIUYUAN into wrong Chinese), wholesale strip removed */
+(function(){try{
+document.querySelectorAll('.wholesale-banner').forEach(function(e){e.remove()});
+document.querySelectorAll('.logo').forEach(function(e){
+  e.classList.add('notranslate');e.setAttribute('translate','no');
+  var s=e.querySelector('small');
+  if(s&&s.textContent.indexOf('秋元纺织')<0&&s.textContent.indexOf('QIUYUAN')<0)
+    s.textContent='秋元纺织 · '+s.textContent;});
+document.querySelectorAll('footer.site h3').forEach(function(e){
+  if(/Qiuyuan|QIUYUAN|秋元/.test(e.textContent)){
+    e.classList.add('notranslate');e.setAttribute('translate','no');
+    if(e.textContent.indexOf('秋元纺织')<0&&/Qiuyuan/.test(e.textContent))
+      e.textContent=e.textContent.trim()+' 秋元纺织';}});
+}catch(err){}})();

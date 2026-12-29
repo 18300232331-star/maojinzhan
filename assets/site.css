@@ -781,3 +781,38 @@ img[src*="cat/face-towels"]{content:url(/img/face-towel-classic-cotton.webp)}
 img[src*="cat/bath-towels"]{content:url(/img/custom-jacquard-logo-bath-towel.webp)}
 img[src*="cat/hotel-towels"]{content:url(/img/bath-towel-satin-border-500gsm.webp)}
 img[src*="bath-towel-ring-spun-500gsm"]{content:url(/img/bath-towel-zero-twist-520gsm.webp)}
+
+/* ===== v5 boss fix 20261229 (hero quad / banner half / equal cards / no wholesale strip) ===== */
+.wholesale-banner{display:none!important}
+.logo .brand-cn{font-weight:700}
+.hero-quad{position:absolute;top:0;inset-inline-end:0;width:58%;height:100%;
+display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:6px;
+padding:6px;box-sizing:border-box;background:#f7f2e9}
+.hero-quad figure{position:relative;margin:0;overflow:hidden;background:#e9e0cd}
+.hero-quad img{width:100%;height:100%;object-fit:cover;display:block}
+.hero-quad figcaption{position:absolute;inset-inline-start:10px;bottom:10px;
+background:rgba(23,58,58,.88);color:#fff;font-size:13px;font-weight:700;
+padding:5px 12px;letter-spacing:.04em}
+.hero-quad a{display:block;height:100%}
+@media(max-width:900px){.hero-quad{width:52%}}
+@media(max-width:640px){.car-track{height:790px}
+.hero-quad{width:100%;height:40%;top:auto;bottom:0}
+.hero-quad figcaption{font-size:12px;padding:4px 9px}}
+/* inner banner (products etc): height halved, image side kept */
+.banner{height:168px}
+.banner h1{font-size:32px;margin-bottom:6px}
+.banner p{font-size:15.5px}
+@media(max-width:640px){.banner{height:250px}
+.banner>img{height:40%}
+.banner .wrap{padding-top:24px}
+.banner h1{font-size:27px}}
+/* category cards: uniform ratio, equal height, grid filled */
+#page-products .grid2{grid-template-columns:repeat(3,1fr);gap:24px;align-items:stretch}
+#page-products .grid3{align-items:stretch}
+.catnav-card{display:flex;flex-direction:column;height:100%}
+.catnav-card>a{display:block}
+.catnav-card img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.catnav-card .body{flex:1;display:flex;flex-direction:column;gap:8px}
+.catnav-card .more{margin-top:auto}
+@media(max-width:900px){#page-products .grid2{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){#page-products .grid2{grid-template-columns:repeat(2,1fr);gap:12px}}
