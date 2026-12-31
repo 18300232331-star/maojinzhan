@@ -870,3 +870,52 @@ border-radius:16px}
 .news-card .body{padding:16px 20px 20px}
 .card .body,.catnav-card .body{padding:18px 20px 20px!important}
 @media(max-width:640px){.news-card .news-tag{margin:14px 16px 0}.news-card time,.news-card h3,.news-card h2,.news-card p{margin-inline:16px!important}.news-card .read-more{margin-inline:16px}.card .body,.catnav-card .body{padding:14px 16px 16px!important}}
+
+/* ===== header-fix-20261231: one-row header all languages (ten-site standard).
+   Long-language nav shrinks (clamp), search flexes, tel hides first then
+   search, lang pill fixed nowrap, logo never squeezed on desktop, RTL via
+   logical margins. Do not revert; generators must keep this block + ?v=. ===== */
+@media(min-width:1025px){
+ header.site .nav{flex-wrap:nowrap!important;height:66px!important;min-height:66px;padding-top:0!important;padding-bottom:0!important;gap:clamp(8px,1.2vw,18px)}
+ header.site .logo{flex:none;white-space:nowrap;font-size:clamp(17px,1.45vw,21px)}
+ header.site nav.main{display:flex;flex-wrap:nowrap;align-items:center;min-width:0;margin-left:0;margin-right:0;margin-inline-start:auto;gap:clamp(8px,1.05vw,18px)}
+ header.site nav.main a{white-space:nowrap;font-size:clamp(12.5px,.95vw,15px);padding-inline:2px}
+ header.site nav.main .search{flex:0 1 160px;min-width:64px}
+ header.site .search input{width:100%!important;min-width:0;box-sizing:border-box}
+ header.site .lang,header.site .burger{flex:none}
+ header.site .lang-btn{white-space:nowrap;padding:0 clamp(9px,.9vw,14px);font-size:clamp(12.5px,.95vw,14px)}
+ header.site .quote-top{flex:none;white-space:nowrap!important;padding:8px clamp(10px,1vw,18px);font-size:clamp(12.5px,.95vw,14.5px)}
+ header.site .nav-tel{flex:none;white-space:nowrap;font-size:clamp(13px,1vw,15px)}
+}
+@media(min-width:1025px) and (max-width:1400px){
+ header.site .nav-tel{display:none}
+ header.site nav.main .search{flex-basis:128px}
+}
+@media(min-width:1025px) and (max-width:1180px){
+ header.site nav.main .search{display:none}
+}
+@media(max-width:1024px){
+ header.site .nav{flex-wrap:nowrap!important;height:60px!important;min-height:60px;padding-top:0!important;padding-bottom:0!important;gap:8px}
+ header.site .logo{flex:0 1 auto;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:clamp(15px,4.4vw,19px)}
+ header.site .lang{flex:none;margin-left:0;margin-right:0;margin-inline-start:auto}
+ header.site .lang-btn{white-space:nowrap;padding:0 10px;font-size:13px;max-width:42vw;overflow:hidden;text-overflow:ellipsis}
+ header.site .burger{flex:none}
+ header.site .quote-top,header.site .nav-tel{display:none!important}
+ header.site nav.main .search{width:100%}
+ header.site nav.main .search input{width:100%!important;box-sizing:border-box}
+}
+/* header-fix-20261231 towel extra: tel hides first (<=1560), nav never overlaps logo */
+@media(min-width:1025px){
+ header.site nav.main{justify-content:flex-start;gap:clamp(6px,.8vw,14px)}
+ header.site nav.main a{font-size:clamp(12px,.9vw,14.5px)}
+ header.site nav.main .search{flex-basis:120px}
+}
+@media(min-width:1025px) and (max-width:1560px){header.site .nav-tel{display:none}}
+/* header-fix-20261231 mobile burger: some towel lang pages have an extra
+   </div> leaving .burger outside .nav; pin it in the header row anyway. */
+@media(max-width:1024px){
+ header.site .nav{box-sizing:border-box;padding-inline-end:60px}
+ header.site .burger{position:absolute;top:9px;inset-inline-end:14px;margin:0}
+ header.site .logo{font-size:clamp(14.5px,4vw,17px)}
+ header.site .lang-btn{max-width:38vw;font-size:12.5px;padding:0 9px}
+}
