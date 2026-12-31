@@ -856,3 +856,17 @@ padding-inline-end:36px}
 border-radius:16px}
 .hero-static .car-cap .wrap{width:100%;margin:0;padding:28px 22px 0}
 .hero-static .car-cap h1{font-size:30px}}
+
+/* ===== card radius/padding unify 20261231 (boss screenshot) ===== */
+.card,.news-card,.catnav-card{border-radius:18px!important;overflow:hidden!important}
+.card img,.news-card img,.catnav-card img,.related .card img{border-radius:0!important;display:block;width:100%;object-fit:cover!important;background:#f1eadd}
+.news-card{padding:0!important}
+.news-card>a{display:flex;flex-direction:column;flex:1}
+.news-card .news-tag{margin:16px 20px 0;align-self:flex-start}
+.news-card time{margin:8px 20px 0!important}
+.news-card h3,.news-card h2{margin:6px 20px 0!important}
+.news-card p{margin:6px 20px 0!important}
+.news-card .read-more{margin:auto 20px 0;padding:12px 0 20px;font-weight:700;color:#0f4c4c}
+.news-card .body{padding:16px 20px 20px}
+.card .body,.catnav-card .body{padding:18px 20px 20px!important}
+@media(max-width:640px){.news-card .news-tag{margin:14px 16px 0}.news-card time,.news-card h3,.news-card h2,.news-card p{margin-inline:16px!important}.news-card .read-more{margin-inline:16px}.card .body,.catnav-card .body{padding:14px 16px 16px!important}}
